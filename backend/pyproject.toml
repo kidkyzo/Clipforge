@@ -1,0 +1,18 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "edge-tts>=7.3.1",
+    "fastapi>=0.165.0",
+    "faster-whisper>=1.2.1",
+    "httpx>=0.28.1",
+    "numpy>=2.5.5",
+    "nvidia-cublas-cu12<12.9",
+    "nvidia-cudnn-cu12<9.10",
+    "pydantic>=2.14.4",
+    "python-multipart>=0.0.34",
+    "uvicorn[standard]>=0.54.0",
+    "yt-dlp[default]>=2026.1.1",
+]

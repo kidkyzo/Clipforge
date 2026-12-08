@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-display), "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: var(--font-sans), "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-mono), "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: light;
+  --canvas: #F5F4F0;
+  --surface: #FFFFFF;
+  --subtle: #EFEDE7;
+  --border: #E6E4DD;
+  --border-strong: #D4D1C7;
+  --ink: #141413;
+  --ink-secondary: #5E5C56;
+  --ink-muted: #8C8980;
+  --accent: #0D7A5F;
+  --danger: #D94032;
+}
+
+html,
+body {
+  background-color: #F5F4F0;
+  color: #141413;
+  font-family: var(--font-sans), "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display), "Bricolage Grotesque", system-ui, sans-serif;
+}
+
+.font-mono, code, kbd {
+  font-family: var(--font-mono), "IBM Plex Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+button:not(:disabled),
+a[href],
+select,
+label[for] {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #0D7A5F;
+  outline-offset: 2px;
+}
+
+input[type="range"] {
+  accent-color: #141413;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  accent-color: #0D7A5F;
+  cursor: pointer;
+}
+
+/* Crisp warm minimal scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4D1C7;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B5B1A6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

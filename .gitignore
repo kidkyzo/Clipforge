@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+frontend/.next/
+frontend/out/
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local media, database & exports
+backend/storage/
+*.db
+*.db-shm
+*.db-wal
+
+# Environment & OS
+.env
+.env.local
+.DS_Store
+Thumbs.db
